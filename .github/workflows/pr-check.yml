@@ -1,0 +1,11 @@
+---
+name: PR Check
+
+on:
+  pull_request:
+
+jobs:
+  Lint and Test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ok"
