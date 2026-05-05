@@ -5,7 +5,8 @@ on:
   pull_request:
 
 jobs:
-  Lint and Test:
+  lint_and_test:
+    name: Lint and Test
     runs-on: ubuntu-latest
     steps:
       - run: echo "ok"
